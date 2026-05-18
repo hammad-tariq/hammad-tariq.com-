@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Seif Eddine Mouelhi",
+    "role": "CTO - GenAI Tech Lead",
+    "company": "Watson X at IBM iX",
+    "content": "Hammad worked with me at Zand Bank as a mobile developer and occasionally as a DevOps engineer, making sure the apps could be streamlined to the relevant stores smoothly. He was always keen on learning new techniques and understanding the architecture layers, from the cloud till the mobile device. Very appreciated from all the team, he is a very kind and excellent team member.",
+    "avatarUrl": "/assets/images/testimonial-seif.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Thomas Russel",
+    "role": "Founder",
+    "company": "Golf Trotter",
+    "content": "Hammad took my existing mobile application and took it to a whole new level. His quality of work is seriously top notch and he was always responsive and available whenever I had a question or needed something done expeditiously. New code was pushed out almost everyday for me to test and I was always amazed at how much progress was made in just a days work. This will be the first of many projects I work on with Hammad as he has earned a loyal customer! Book him today...you won't regret it.",
+    "avatarUrl": "/assets/images/testimonial-thomas.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Waheeda B",
+    "role": "Client",
+    "company": "Upwork",
+    "content": "Hammad was incredible to work with. He jumped in quickly to assist me with an app I was having trouble with and handled everything with professionalism and timely communication. I truly appreciated his responsiveness and technical expertise. I feel lucky to have found him and will definitely be hiring him for future projects!",
+    "avatarUrl": "/assets/images/testimonial-upwork1.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Sayed Saad",
+    "role": "Founder",
+    "company": "CampFit",
+    "content": "Had a great experience working with Hammad. Exceeded my expectations and was able to get things done quickly.",
+    "avatarUrl": "/assets/images/testimonial-sayed.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Antonia K",
+    "role": "Client",
+    "company": "Upwork",
+    "content": "Hammad is very patient and understanding, which is perfect for first timers such as my partner and I.",
+    "avatarUrl": "/assets/images/testimonial-upwork2.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Nathan K",
+    "role": "Client",
+    "company": "Upwork",
+    "content": "Hammad was quick and very professional. Granted, my project was not too difficult but he helped me and checked with me for my satisfaction.",
+    "avatarUrl": "/assets/images/testimonial-upwork3.jpg"
+  }
+]

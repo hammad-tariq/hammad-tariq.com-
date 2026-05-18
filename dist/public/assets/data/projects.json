@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "title": "GoShipSmart",
+    "description": "Logistics and shipment-tracking platform. Drivers manage deliveries, customers track status live, and ops sees the whole pipeline on one dashboard.",
+    "date": "March 2024",
+    "link": "https://goshipsmart.com",
+    "imageUrl": "/assets/images/shipit.png"
+  },
+  {
+    "id": 2,
+    "title": "Albi",
+    "description": "Field-service platform for restoration businesses. Job workflows, scheduling, invoicing, and payments — built for crews that work out of trucks, not desks.",
+    "date": "October 2023",
+    "link": "https://play.google.com/store/apps/details?id=com.albiware.mobile",
+    "imageUrl": "/assets/images/albi.png"
+  },
+  {
+    "id": 3,
+    "title": "Golf Trotter",
+    "description": "Social network for golfers, with profiles, live feeds, and a kiosk mode for self check-in at courses. Iterated on the original app and shipped it to production.",
+    "date": "September 2023",
+    "link": "https://apps.apple.com/us/app/golf-trotter/id6471382630",
+    "imageUrl": "/assets/images/golf.png"
+  },
+  {
+    "id": 4,
+    "title": "Mock First",
+    "description": "AI mock-interview app. Timed sessions, video recording, face and gesture detection, plus OpenAI-powered feedback so candidates know what to fix.",
+    "date": "August 2023",
+    "imageUrl": "/assets/images/mock-first.png"
+  },
+  {
+    "id": 5,
+    "title": "Farm to Home",
+    "description": "Grocery delivery app for fresh produce. Live order tracking, digital payments, and a fulfillment flow that runs from store pick to doorstep.",
+    "date": "April 2022",
+    "link": "https://apps.apple.com/pk/app/farm-to-home-online-shopping/id1455440385",
+    "imageUrl": "/assets/images/farm-to-home.png"
+  },
+  {
+    "id": 6,
+    "title": "DTEK Self Checkout",
+    "description": "Kiosk-mode POS for retail self-checkout. Card and wallet payments, receipt printing, and a dashboard for store-level transaction analytics.",
+    "date": "April 2022",
+    "link": "https://portal.dtek.ai",
+    "imageUrl": "/assets/images/dukaantek.png"
+  },
+  {
+    "id": 7,
+    "title": "Zand Corporate",
+    "description": "Enterprise banking app for Zand Bank UAE. Biometric login and two-factor auth handling sign-on for corporate customers across the country.",
+    "date": "February 2022",
+    "link": "https://play.google.com/store/apps/details?id=ae.zand.corpapp",
+    "imageUrl": "/assets/images/zand-bank.png"
+  },
+  {
+    "id": 8,
+    "title": "Quaf Quiz",
+    "description": "Real-time multiplayer quiz built on Firebase. Live games, push notifications, leaderboards — synced state across hundreds of concurrent players.",
+    "date": "July 2021",
+    "imageUrl": "/assets/images/quaf.png"
+  },
+  {
+    "id": 9,
+    "title": "MEW Pay",
+    "description": "Utility-payment app for Kuwait's Ministry of Electricity & Water. Smart-meter integration and secure bill payments for nationwide residents.",
+    "date": "November 2019",
+    "link": "https://apps.apple.com/kw/app/mew-pay/id1469060309",
+    "imageUrl": "/assets/images/mew.png"
+  },
+  {
+    "id": 10,
+    "title": "Zain KSA",
+    "description": "Official self-care app for Zain KSA — millions of users across Saudi Arabia. Line purchase, recharge, bill pay, and delivery tracking, no mandatory login.",
+    "date": "August 2018",
+    "link": "https://play.google.com/store/apps/details?id=com.zainsa.b2c",
+    "imageUrl": "/assets/images/zain.png"
+  },
+  {
+    "id": 11,
+    "title": "EasyPaisa",
+    "description": "Pakistan's flagship digital wallet, with tens of millions of users. Money transfers, bill pay, mobile top-ups, and secure card-linked transactions.",
+    "date": "June 2016",
+    "link": "https://play.google.com/store/apps/details?id=pk.com.telenor.phoenix",
+    "imageUrl": "/assets/images/easypaisa.png"
+  },
+  {
+    "id": 12,
+    "title": "My Telenor",
+    "description": "Official self-care app for Telenor Pakistan. Account management, usage, offers, and secure telecom services for millions of subscribers.",
+    "date": "April 2015",
+    "link": "https://play.google.com/store/apps/details?id=com.telenor.pakistan.mytelenor&hl=en",
+    "imageUrl": "/assets/images/telenor.png"
+  }
+]

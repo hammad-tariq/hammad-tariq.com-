@@ -1,0 +1,23 @@
+[
+  { "id": 1, "name": "Flutter", "category": "Mobile" },
+  { "id": 2, "name": "Dart", "category": "Mobile" },
+  { "id": 3, "name": "Kotlin", "category": "Mobile" },
+  { "id": 4, "name": "Swift", "category": "Mobile" },
+  { "id": 6, "name": "Next.js", "category": "Backend" },
+  { "id": 7, "name": "Firebase", "category": "Backend" },
+  { "id": 8, "name": "Supabase", "category": "Backend" },
+  { "id": 9, "name": "GraphQL", "category": "Backend" },
+  { "id": 10, "name": "REST API", "category": "Backend" },
+  { "id": 11, "name": "Java", "category": "Backend" },
+  { "id": 12, "name": "Spring Boot", "category": "Backend" },
+  { "id": 13, "name": "CI/CD", "category": "Tools" },
+  { "id": 14, "name": "Git", "category": "Tools" },
+  { "id": 15, "name": "GitHub Actions", "category": "Tools" },
+  { "id": 16, "name": "Fastlane", "category": "Tools" },
+  { "id": 17, "name": "Jenkins", "category": "Tools" },
+  { "id": 18, "name": "Azure DevOps", "category": "Tools" },
+  { "id": 19, "name": "BLE Integration", "category": "Mobile" },
+  { "id": 20, "name": "IoT Development", "category": "Mobile" },
+  { "id": 21, "name": "AI Integration", "category": "Backend" },
+  { "id": 22, "name": "UI/UX Design", "category": "Tools" }
+]

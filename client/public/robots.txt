@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Block common bot junk paths
+Disallow: /api/
+Disallow: /_/
+
+Sitemap: https://hammad-tariq.com/sitemap.xml

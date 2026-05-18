@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "company": "Upwork",
+    "role": "Freelance Software Developer",
+    "duration": "January 2023 - Present",
+    "location": "Islamabad, Pakistan",
+    "description": "Top-Rated Plus with 7,000+ hours and a 100% job success score. Building custom Flutter apps and Firebase/Supabase backends for founders and product teams across iOS, Android, and web — from MVP to store release."
+  },
+  {
+    "id": 2,
+    "company": "DTEK.ai",
+    "role": "Senior Software Developer",
+    "duration": "February 2022 - July 2024",
+    "location": "Dubai, United Arab Emirates",
+    "description": "Led a team building AI-driven retail products, including a self-checkout POS deployed across kiosks. Owned the full lifecycle: architecture, ML workflow integration, release, and post-launch performance work."
+  },
+  {
+    "id": 3,
+    "company": "Zand",
+    "role": "Mobile Application Developer",
+    "duration": "September 2019 - February 2022",
+    "location": "Dubai, United Arab Emirates",
+    "description": "Core mobile engineer on Zand Bank's corporate banking apps for iOS and Android. Built biometric auth, two-factor verification, and the secure transaction flows used by enterprise customers across the UAE."
+  },
+  {
+    "id": 4,
+    "company": "Askvider",
+    "role": "Android & iOS Developer",
+    "duration": "February 2019 - September 2019",
+    "location": "Dubai, United Arab Emirates",
+    "description": "Shipped consumer mobile apps on both platforms. Worked directly with design and backend to ship the UI, integrate APIs, and tune performance for low-end devices."
+  },
+  {
+    "id": 5,
+    "company": "Evamp & Saanga",
+    "role": "Senior Android Developer",
+    "duration": "February 2018 - January 2019",
+    "location": "Islamabad, Pakistan",
+    "description": "Senior on the team behind self-care apps for Telenor Pakistan and Zain KSA — both shipped to millions of users. Mentored junior devs, ran code reviews, and owned release engineering."
+  },
+  {
+    "id": 6,
+    "company": "Switch Solutions",
+    "role": "Senior Android Developer",
+    "duration": "March 2017 - September 2017",
+    "location": "Islamabad, Pakistan",
+    "description": "Led Android development on client apps, focused on performance and crash-free release quality. Reviewed code, paired with juniors, and standardized the team's build and deployment workflow."
+  }
+]

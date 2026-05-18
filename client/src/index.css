@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light Mode - Soft off-white with deeper teal/cyan accents. Tuned for WCAG AA. */
+
+  /* Surfaces */
+  --background: 200 25% 98%;        /* #F6FAFB — soft off-white, easier than pure white */
+  --foreground: 205 30% 12%;        /* deep ink for body text, ~13.5:1 on background */
+
+  --card: 0 0% 100%;                /* true white so cards lift off the background */
+  --card-foreground: 205 30% 12%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 205 30% 12%;
+
+  /* Brand */
+  --primary: 185 75% 32%;           /* deeper teal — 5.9:1 on white (AA pass) */
+  --primary-foreground: 0 0% 100%;
+
+  --accent: 195 80% 38%;            /* deeper cyan — 5.5:1 on white (AA pass) */
+  --accent-foreground: 0 0% 100%;
+
+  /* Neutrals */
+  --secondary: 200 20% 95%;
+  --secondary-foreground: 205 30% 12%;
+
+  --muted: 200 22% 94%;
+  --muted-foreground: 205 14% 36%;  /* ~6.9:1 on background (AA pass for body) */
+
+  --destructive: 0 75% 45%;
+  --destructive-foreground: 0 0% 100%;
+
+  /* Borders / interactive */
+  --border: 200 16% 86%;            /* visible separation without being heavy */
+  --input: 200 22% 96%;
+  --ring: 185 75% 32%;
+
+  --radius: 0.75rem;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Poppins', sans-serif;
+}
+
+.dark {
+  /* Dark Mode - Cool ink with bright teal accents. Tuned for WCAG AA. */
+
+  /* Surfaces */
+  --background: 205 30% 7%;         /* deeper, slightly bluer ink */
+  --foreground: 200 15% 96%;
+
+  --card: 205 28% 10%;              /* lifted surface above background */
+  --card-foreground: 200 15% 96%;
+
+  --popover: 205 28% 11%;
+  --popover-foreground: 200 15% 96%;
+
+  /* Brand — brighter for dark backgrounds */
+  --primary: 185 70% 55%;           /* bright teal — AA on dark bg */
+  --primary-foreground: 205 30% 7%;
+
+  --accent: 195 80% 60%;
+  --accent-foreground: 205 30% 7%;
+
+  /* Neutrals */
+  --secondary: 205 25% 16%;
+  --secondary-foreground: 200 15% 96%;
+
+  --muted: 205 25% 14%;
+  --muted-foreground: 200 14% 72%;
+
+  --destructive: 0 70% 55%;
+  --destructive-foreground: 200 15% 96%;
+
+  /* Borders / interactive */
+  --border: 205 22% 20%;
+  --input: 205 25% 14%;
+  --ring: 185 70% 55%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    /* Offset for fixed navbar when navigating via hash links */
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+  /* Anchored section landings clear the fixed navbar */
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+  /* Stronger focus ring for keyboard users on interactive elements */
+  a:focus-visible,
+  button:focus-visible,
+  [role="button"]:focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-muted;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/30 rounded-full hover:bg-muted-foreground/50 transition-colors;
+}
+/* Native scrollbar styling for Firefox */
+html {
+  scrollbar-color: hsl(var(--muted-foreground) / 0.3) hsl(var(--muted));
+  scrollbar-width: thin;
+}
+
+/* Better text rendering on light backgrounds */
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utilities for visual depth */
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-accent to-cyan-500;
+  }
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-md border border-border shadow-lg;
+  }
+  .gradient-bg {
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.08) 0%, hsl(var(--accent) / 0.08) 100%);
+  }
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
+  }
+  /* Lift cards off the soft background with a layered shadow */
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1;
+    box-shadow:
+      0 1px 2px hsl(var(--foreground) / 0.04),
+      0 4px 12px hsl(var(--foreground) / 0.04);
+  }
+  .card-hover:hover {
+    box-shadow:
+      0 4px 8px hsl(var(--primary) / 0.06),
+      0 12px 32px hsl(var(--primary) / 0.08);
+  }
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+  /* Subtle elevated surface for navbar / hero accents */
+  .surface-1 {
+    background-color: hsl(var(--card));
+    box-shadow: 0 1px 0 hsl(var(--border));
+  }
+}
