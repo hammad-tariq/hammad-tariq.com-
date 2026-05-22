@@ -1,19 +1,19 @@
 [
   {
     "id": 1,
-    "name": "Seif Eddine Mouelhi",
-    "role": "CTO - GenAI Tech Lead",
-    "company": "Watson X at IBM iX",
-    "content": "Hammad worked with me at Zand Bank as a mobile developer and occasionally as a DevOps engineer, making sure the apps could be streamlined to the relevant stores smoothly. He was always keen on learning new techniques and understanding the architecture layers, from the cloud till the mobile device. Very appreciated from all the team, he is a very kind and excellent team member.",
-    "avatarUrl": "/assets/images/testimonial-seif.jpg"
-  },
-  {
-    "id": 2,
     "name": "Thomas Russel",
     "role": "Founder",
     "company": "Golf Trotter",
     "content": "Hammad took my existing mobile application and took it to a whole new level. His quality of work is seriously top notch and he was always responsive and available whenever I had a question or needed something done expeditiously. New code was pushed out almost everyday for me to test and I was always amazed at how much progress was made in just a days work. This will be the first of many projects I work on with Hammad as he has earned a loyal customer! Book him today...you won't regret it.",
     "avatarUrl": "/assets/images/testimonial-thomas.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Seif Eddine Mouelhi",
+    "role": "CTO - GenAI Tech Lead",
+    "company": "Watson X at IBM iX",
+    "content": "Hammad worked with me at Zand Bank as a mobile developer and occasionally as a DevOps engineer, making sure the apps could be streamlined to the relevant stores smoothly. He was always keen on learning new techniques and understanding the architecture layers, from the cloud till the mobile device. Very appreciated from all the team, he is a very kind and excellent team member.",
+    "avatarUrl": "/assets/images/testimonial-seif.jpg"
   },
   {
     "id": 3,

@@ -10,7 +10,7 @@ export function Footer() {
           <div className="text-center md:text-left">
             <h3 className="text-2xl font-bold font-display text-foreground mb-2">Hammad Tariq</h3>
             <p className="text-muted-foreground">
-              Multi-Disciplined Developer based in Islamabad.
+              Senior mobile and full-stack developer. Islamabad.
             </p>
           </div>
 

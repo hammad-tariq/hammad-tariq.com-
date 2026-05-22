@@ -5,7 +5,7 @@
     "role": "Freelance Software Developer",
     "duration": "January 2023 - Present",
     "location": "Islamabad, Pakistan",
-    "description": "Top-Rated Plus with 7,000+ hours and a 100% job success score. Building custom Flutter apps and Firebase/Supabase backends for founders and product teams across iOS, Android, and web — from MVP to store release."
+    "description": "Top-Rated Plus with 7,000+ hours and a 100% Job Success Score. Building mobile and full-stack apps for founders and product teams across iOS, Android, and web — Flutter, React Native, Swift, Kotlin, Next.js, Supabase, Firebase. AI features (RAG, agents, computer vision, OpenAI / Anthropic / Gemini) and store releases included. AI-native workflow with Cursor and Claude Code."
   },
   {
     "id": 2,
@@ -13,15 +13,15 @@
     "role": "Senior Software Developer",
     "duration": "February 2022 - July 2024",
     "location": "Dubai, United Arab Emirates",
-    "description": "Led a team building AI-driven retail products, including a self-checkout POS deployed across kiosks. Owned the full lifecycle: architecture, ML workflow integration, release, and post-launch performance work."
+    "description": "Led the team behind DTEK Swift, a computer-vision self-checkout deployed across kiosks in 7 markets. Owned architecture, ML workflow integration, release, and post-launch performance work. DTEK raised $20M during this period."
   },
   {
     "id": 3,
-    "company": "Zand",
+    "company": "Zand Bank",
     "role": "Mobile Application Developer",
     "duration": "September 2019 - February 2022",
     "location": "Dubai, United Arab Emirates",
-    "description": "Core mobile engineer on Zand Bank's corporate banking apps for iOS and Android. Built biometric auth, two-factor verification, and the secure transaction flows used by enterprise customers across the UAE."
+    "description": "Core mobile engineer on Zand — the UAE's first fully digital corporate bank, backed by Franklin Templeton and Aditya Birla. Built the iOS and Android apps for corporate customers: biometric auth, two-factor verification, and the secure transaction flows running on day one."
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "role": "Android & iOS Developer",
     "duration": "February 2019 - September 2019",
     "location": "Dubai, United Arab Emirates",
-    "description": "Shipped consumer mobile apps on both platforms. Worked directly with design and backend to ship the UI, integrate APIs, and tune performance for low-end devices."
+    "description": "Shipped consumer mobile apps on both platforms. Worked directly with design and backend to deliver the UI, integrate APIs, and tune performance for low-end devices."
   },
   {
     "id": 5,

@@ -104,31 +104,17 @@ export default function Home() {
             >
               <div className="inline-flex items-center rounded-full border border-primary/30 bg-gradient-to-r from-primary/10 to-accent/10 px-4 py-2 text-sm font-semibold text-primary mb-6 shadow-sm">
                 <span className="flex h-2 w-2 rounded-full bg-primary mr-2 animate-pulse"></span>
-                Available for Hire • Open to Opportunities
+                Available for new work
               </div>
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold font-display leading-tight mb-6">
-                I Build <span className="gradient-text">Flutter Apps</span> <br />
+                I Ship <span className="gradient-text">Production Apps</span> <br />
                 Used by Millions
               </h1>
               <p className="text-xl text-muted-foreground mb-6 max-w-lg leading-relaxed font-medium">
-                Built apps for Telenor, Zain KSA, and Zand Bank. A decade of cross-platform work that ships on time, scales under pressure, and keeps users coming back.
+                Senior mobile and full-stack developer. 11+ years shipping iOS, Android, and web for founders, banks, and product teams — Zand, DTEK, Telenor, Zain KSA.
               </p>
-              <p className="text-lg font-bold text-foreground mb-6">
+              <p className="text-lg font-bold text-foreground mb-8">
                 If you need it built right, let's talk.
-              </p>
-              <div className="flex flex-wrap items-center gap-3 mb-8">
-                <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-1.5">
-                  <span className="text-sm font-semibold text-primary">Telenor</span>
-                </div>
-                <div className="inline-flex items-center gap-2 bg-accent/10 border border-accent/20 rounded-full px-4 py-1.5">
-                  <span className="text-sm font-semibold text-accent">Zain KSA</span>
-                </div>
-                <div className="inline-flex items-center gap-2 bg-green-500/10 border border-green-500/20 rounded-full px-4 py-1.5">
-                  <span className="text-sm font-semibold text-green-600 dark:text-green-400">Zand Bank</span>
-                </div>
-              </div>
-              <p className="text-base text-muted-foreground mb-8 max-w-lg leading-relaxed">
-                Design. Development. Consulting. 10+ years, still shipping.
               </p>
               
               <div className="flex flex-wrap gap-4 mb-2">
@@ -199,7 +185,7 @@ export default function Home() {
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
                 className="absolute -bottom-6 -left-6 z-20 bg-card p-4 rounded-xl shadow-xl border border-border max-w-[160px]"
               >
-                <div className="text-3xl font-bold text-primary">10+</div>
+                <div className="text-3xl font-bold text-primary">11+</div>
                 <div className="text-sm text-muted-foreground font-medium">Years of Experience</div>
               </motion.div>
 
@@ -271,17 +257,17 @@ export default function Home() {
                   <span className="text-muted-foreground">• Top 3% on Upwork</span>
                 </div>
                 <h3 className="text-2xl md:text-3xl font-bold mb-6">
-                  Apps that ship, scale, and stay shipped.
+                  Production apps, end to end.
                 </h3>
               </div>
 
               <div className="space-y-6 mb-8">
                 <p className="text-muted-foreground leading-relaxed text-base md:text-lg text-justify md:text-left max-w-4xl mx-auto">
-                  A decade of building mobile and web apps. I pair Flutter with Firebase or Supabase so you ship one codebase to iOS, Android, and web — and don't pay for it later in maintenance.
+                  I ship mobile and web apps for founders and product teams — one codebase or native, whichever fits the product. Backend, payments, auth, AI, deployment all in scope.
                 </p>
 
                 <p className="text-muted-foreground leading-relaxed text-base md:text-lg text-justify md:text-left max-w-4xl mx-auto">
-                  Custom app development, backend workflows, store deployments. <span className="font-semibold text-foreground">Real products, in production, for real businesses.</span>
+                  Framework-agnostic by design. Flutter, React Native, Swift, Kotlin, Next.js, Node, Python — I pick the stack that fits the work, not the other way around. AI is in the kit too: shipping RAG, agents, and computer-vision features for clients, and running an AI-native workflow (Cursor, Claude Code) day to day. <span className="font-semibold text-foreground">Clean architecture, long-term maintenance in mind.</span>
                 </p>
 
                 <p className="text-center md:text-left">
@@ -289,42 +275,40 @@ export default function Home() {
                     I don't hand off code; I hand off shipped apps.
                   </span>
                 </p>
+
+                <p className="text-muted-foreground leading-relaxed text-base text-justify md:text-left max-w-4xl mx-auto pt-2">
+                  Top-Rated Plus on Upwork. 7,000+ hours, 100% Job Success Score, 40+ shipped apps, 11+ years.
+                </p>
               </div>
 
               <div className="space-y-6 mb-8">
                 <div>
-                  <h4 className="text-xl font-bold text-foreground mb-4">What I do:</h4>
-                  <div className="grid md:grid-cols-2 gap-3">
+                  <h4 className="text-xl font-bold text-foreground mb-4">Why clients hire me:</h4>
+                  <div className="grid md:grid-cols-2 gap-4">
                     {[
-                      "✅ Cross-platform apps in Flutter & Dart",
-                      "✅ Full-stack web with Next.js",
-                      "✅ Backends with REST, GraphQL, Supabase, Firebase",
-                      "✅ UI/UX design and optimization",
-                      "✅ App Store & Google Play deployment",
-                      "✅ Performance tuning and bug triage",
-                      "✅ BLE, Wi-Fi, and IoT integrations",
-                      "✅ Native Swift & Kotlin bridges",
-                      "✅ AI app development and LLM integrations",
+                      {
+                        title: "Daily working builds",
+                        desc: "You test progress every day, not at a milestone reveal. Course-correct early, ship faster.",
+                      },
+                      {
+                        title: "Ships on time",
+                        desc: "11+ years and 40+ apps in production. AI-native workflow (Cursor, Claude Code) compresses the boring parts so estimates land where I say they'll land.",
+                      },
+                      {
+                        title: "Security-first",
+                        desc: "Comfortable with banking-grade auth, biometrics, and the compliance work that goes with them.",
+                      },
+                      {
+                        title: "Founder-first thinking",
+                        desc: "I solve the business problem, not just the ticket. Comes from building my own SaaS.",
+                      },
                     ].map((item, idx) => (
-                      <div key={idx} className="flex items-start gap-2 text-sm">
-                        <span className="text-primary mt-0.5 flex-shrink-0">✓</span>
-                        <span className="text-muted-foreground">{item.replace('✅ ', '')}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="pt-6">
-                  <h4 className="text-xl font-bold text-foreground mb-4">Why Clients Trust Me:</h4>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    {[
-                      { title: "Founder First Approach", desc: "Solving real business challenges" },
-                      { title: "Full Cycle Support", desc: "From idea to launch and beyond" },
-                      { title: "Scalable Systems", desc: "Tech that grows with you" },
-                    ].map((item, idx) => (
-                      <div key={idx} className="bg-gradient-to-br from-primary/5 to-accent/5 rounded-xl p-4 border border-primary/10">
+                      <div
+                        key={idx}
+                        className="bg-gradient-to-br from-primary/5 to-accent/5 rounded-xl p-5 border border-primary/10"
+                      >
                         <h5 className="font-bold text-foreground mb-2">{item.title}</h5>
-                        <p className="text-sm text-muted-foreground">{item.desc}</p>
+                        <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                       </div>
                     ))}
                   </div>
@@ -332,13 +316,11 @@ export default function Home() {
 
                 <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-4 border border-primary/20">
                   <div className="flex flex-wrap items-center justify-center gap-4 text-sm">
-                    <span className="font-semibold">📱 30+ SaaS apps, 5+ AI apps shipped</span>
+                    <span className="font-semibold">35+ SaaS apps, 5+ AI apps shipped</span>
                     <span>•</span>
-                    <span>🎓 B.S. Computer Science, 2015</span>
+                    <span>B.S. Computer Science, 2015</span>
                     <span>•</span>
-                    <span>⏰ 40 hrs/week available</span>
-                    <span>•</span>
-                    <span>📝 NDA on request</span>
+                    <span>40 hrs/week available</span>
                   </div>
                 </div>
               </div>
@@ -372,48 +354,64 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <SectionHeading title="What I Build" subtitle="CAPABILITIES" />
           <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto text-lg">
-            Three things I'm hired for, repeatedly.
+            Four offerings. The stack underneath is whatever fits the product.
           </p>
-          
-          <div className="grid md:grid-cols-3 gap-8">
+
+          <div className="grid md:grid-cols-2 gap-8">
             {[
-              { title: "Mobile Development", icon: <Terminal className="w-8 h-8" />, category: "Mobile" },
-              { title: "Backend Systems", icon: <Database className="w-8 h-8" />, category: "Backend" },
-              { title: "Tools & DevOps", icon: <Wrench className="w-8 h-8" />, category: "Tools" },
-            ].map((group, idx) => {
-              const groupSkills = skills?.filter(s => s.category === group.category) || [];
-              
-              return (
-                <motion.div
-                  key={idx}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: idx * 0.2 }}
-                  className="bg-card rounded-2xl p-8 border border-border/50 shadow-lg hover:shadow-2xl hover:border-primary/50 transition-all duration-300 card-hover group"
-                >
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
-                    {group.icon}
-                  </div>
-                  <h3 className="text-2xl font-bold mb-6 group-hover:text-primary transition-colors">{group.title}</h3>
-                  <div className="flex flex-wrap gap-2">
-                    {groupSkills.length > 0 ? (
-                      groupSkills.map((skill) => (
-                        <Badge 
-                          key={skill.id} 
-                          variant="secondary" 
-                          className="px-4 py-1.5 text-sm font-medium bg-gradient-to-r from-primary/10 to-accent/10 text-foreground hover:from-primary hover:to-accent hover:text-white transition-all border border-primary/20"
-                        >
-                          {skill.name}
-                        </Badge>
-                      ))
-                    ) : (
-                      <p className="text-sm text-muted-foreground">Loading skills...</p>
-                    )}
-                  </div>
-                </motion.div>
-              );
-            })}
+              {
+                title: "Mobile apps",
+                icon: <Terminal className="w-8 h-8" />,
+                description: "Cross-platform and native. iOS and Android, one codebase or per-platform, depending on what the product actually needs.",
+                stack: ["Flutter", "React Native", "Swift", "Kotlin", "Dart"],
+              },
+              {
+                title: "Web & backend",
+                icon: <Database className="w-8 h-8" />,
+                description: "Full-stack web apps, APIs, and the data layer behind them. Multi-tenant SaaS, real-time features, the boring-and-necessary parts.",
+                stack: ["Next.js", "Supabase", "Firebase", "Node.js", "Python", "C#", "PostgreSQL", "REST", "GraphQL"],
+              },
+              {
+                title: "AI features & agents",
+                icon: <Wrench className="w-8 h-8" />,
+                description: "Production AI, not demo AI. RAG pipelines, agentic workflows, voice agents, computer vision, on-device ML — shipped, not prototyped. I also ship with AI: Cursor and Claude Code are in the daily loop.",
+                stack: ["OpenAI", "Anthropic", "Gemini", "RAG", "Agents", "Computer Vision", "On-device ML", "Cursor", "Claude Code"],
+              },
+              {
+                title: "Payments, auth & release",
+                icon: <Code2 className="w-8 h-8" />,
+                description: "The operational layer most freelancers leave to someone else. Subscriptions, biometric auth, CI/CD, and the App Store / Play Store gauntlet.",
+                stack: ["Stripe", "RevenueCat", "IAP", "OAuth", "Biometrics", "CI/CD", "Fastlane", "App Store", "Google Play"],
+              },
+            ].map((group, idx) => (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="bg-card rounded-2xl p-8 border border-border/50 shadow-lg hover:shadow-2xl hover:border-primary/50 transition-all duration-300 card-hover group"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center text-primary mb-5 group-hover:scale-110 transition-transform">
+                  {group.icon}
+                </div>
+                <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">
+                  {group.title}
+                </h3>
+                <p className="text-muted-foreground mb-5 leading-relaxed">{group.description}</p>
+                <div className="flex flex-wrap gap-2">
+                  {group.stack.map((tech) => (
+                    <Badge
+                      key={tech}
+                      variant="secondary"
+                      className="px-3 py-1 text-xs font-medium bg-muted text-muted-foreground border border-border"
+                    >
+                      {tech}
+                    </Badge>
+                  ))}
+                </div>
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>
@@ -492,14 +490,16 @@ export default function Home() {
             {projects?.map((project) => (
               <motion.div key={project.id} variants={itemVariants}>
                 <Card className="h-full overflow-hidden border-border/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group bg-card">
-                  <div className="relative min-h-64 md:min-h-80 overflow-hidden bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-primary/10 to-accent/10">
                     {/* project workspace mockups */}
                     <img
                       src={project.imageUrl || `/assets/images/placeholder-project.jpg`}
                       alt={`${project.title} — screenshot`}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      width="800"
+                      height="600"
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                       onError={(e) => {
                         // Fallback to gradient placeholder if image not found
                         const target = e.target as HTMLImageElement;
@@ -588,7 +588,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <SectionHeading title="Got an app to ship?" subtitle="CONTACT" />
           <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-            Tell me what you're building. I'll tell you if I can help, and what it'll take.
+            Tell me what you're building. I'll tell you honestly if I can help and what it'll take.
           </p>
           
           <div className="max-w-4xl mx-auto bg-card rounded-3xl shadow-2xl border border-border overflow-hidden flex flex-col md:flex-row">
@@ -598,7 +598,7 @@ export default function Home() {
               <div>
                 <h3 className="text-3xl font-bold font-display mb-3">Free 30-min call</h3>
                 <p className="text-white/90 text-base mb-8 leading-relaxed">
-                  No pitch. Tell me what you're building, I'll tell you if I can help and what it'll take. Available for freelance and full-time roles.
+                  No pitch. Tell me what you're building, I'll tell you honestly if I can help and what it'll take. NDA on request.
                 </p>
                 
                 <div className="space-y-6">
